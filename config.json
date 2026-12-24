@@ -1,6 +1,6 @@
 {
-  "serverHost": "example.aternos.me",
-  "serverPort": 12345,
-  "botUsername": "MyBot",
+  "serverHost": "flatfish.aternos.host",
+  "serverPort": 44640,
+  "botUsername": "gojo",
   "botChunk": 1
 }
